@@ -11,9 +11,7 @@ A curated list of hands-on DevOps projects (1–10). Each project has: reproduci
 2. CI/CD: Build pipeline (GitHub Actions) → Docker image → Azure Container Registry → Azure Web App
 3. Infrastructure as Code: Terraform VNet + AKS
 4. Monitoring: Prometheus + Grafana on AKS
-5. Secrets: Azure Key Vault integration
-6. ...
-
+5. Secrets: Azure Key Vault integration.
 
 ## How to run a project locally
 1. Clone repo: `git clone https://github.com/Cant-Beat/devops-projects.git`
